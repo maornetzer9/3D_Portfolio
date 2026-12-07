@@ -54,11 +54,21 @@ A cinema operations workspace for managing movies, members, and subscriptions. I
 
 [Live Demo](https://cinemahub-xi3w.onrender.com) · [Source Code](https://github.com/maornetzer9/cinemahub-frontend)
 
-### 3. Customize Shirt With AI
+### 3. WEARFORM
 
-A 3D T-shirt customization interface built with React, Three.js, and Tailwind CSS. The availability of its AI image-generation service has not been independently verified.
+**AI-Powered 3D Apparel Studio · Imagine It. Wear It.**
 
-[Live Demo](https://ai-customize-t-shirts-frontend.onrender.com) · [Source Code](https://github.com/maornetzer9/AI-Customize-T-Shirts-Frontend)
+A full-stack, AI-powered 3D apparel studio for customizing shirts in real time. Generate chest logos and full-shirt designs with Cloudflare Workers AI, upload images, adjust colors, and control each design layer independently in a responsive browser interface.
+
+**Stack:** React, Vite, Three.js, React Three Fiber, Drei, Tailwind CSS, Valtio, Framer Motion, Node.js, Express, Cloudflare Workers AI.
+
+The studio is deployed as a Render static site with a separate Express API. Core customization works independently of the AI service; generation requires the API and its provider configuration.
+
+[Live Demo](https://wearform-studio.onrender.com) · [Frontend](https://github.com/maornetzer9/wearform-frontend) · [Backend](https://github.com/maornetzer9/wearform-backend)
+
+![WEARFORM social preview showing the current studio and gold shirt](src/assets/wearform-social-preview.jpg)
+
+The preview is the official 1200×630 image from [WEARFORM's frontend](https://github.com/maornetzer9/wearform-frontend/blob/df1cf3d20630f3c175ad6c8d50ce7442d5d295ba/public/og.jpg), reused without cropping or alteration.
 
 ## Preview
 

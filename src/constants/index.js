@@ -23,7 +23,7 @@ import {
   nextMarket,
   cinemaHub,
   sharonGalOr,
-  AIShirtModel,
+  wearform,
 } from "../assets";
 
 
@@ -210,26 +210,21 @@ const projects = [
     web_link: "https://cinemahub-xi3w.onrender.com",
   },
   {
-    name: "Customize Shirt With AI",
+    name: "WEARFORM",
     description:
-    "This is a web application that enables users to customize T-shirts with unique designs using OpenAI's image generation technology. Users can choose to place a logo or a full-shirt design, applying personal or predefined images. The platform leverages AI to generate and preview designs in real-time, allowing for a personalized and creative user experience.",
+      "A full-stack, AI-powered 3D apparel studio for customizing shirts in real time. Generate chest logos and full-shirt designs with Cloudflare Workers AI, upload images, adjust colors, and control each design layer independently in a responsive browser interface.",
     tags: [
-      {
-        name: "react-vite",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "threejs",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwindcss",
-        color: "pink-text-gradient",
-      },
+      { name: "react", color: "blue-text-gradient" },
+      { name: "threejs", color: "green-text-gradient" },
+      { name: "tailwindcss", color: "pink-text-gradient" },
+      { name: "valtio", color: "blue-text-gradient" },
+      { name: "express", color: "green-text-gradient" },
+      { name: "cloudflare-ai", color: "pink-text-gradient" },
     ],
-    image: AIShirtModel,
-    source_code_link: "https://github.com/maornetzer9/AI-Customize-T-Shirts-Frontend",
-    web_link: "https://ai-customize-t-shirts-frontend.onrender.com",
+    image: wearform,
+    image_alt: "WEARFORM — AI-Powered 3D Apparel Studio with a gold shirt and custom chest mark",
+    source_code_link: "https://github.com/maornetzer9/wearform-frontend",
+    web_link: "https://wearform-studio.onrender.com",
   },
 ];
 

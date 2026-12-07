@@ -53,4 +53,4 @@ npm ls --all
 
 Audit commands exit nonzero while residual findings remain; do not disable checks or use `npm audit fix --force` to conceal them. The project currently has no automated test, lint, or type-check scripts.
 
-Reassess these findings before adding user-controlled router destinations, server rendering, Drei TransformControls, or a Node.js production runtime. Recheck available compatible releases before the next dependency update. Contact-form delivery and the separate T-shirt project's AI service require separate service-level verification.
+Reassess these findings before adding user-controlled router destinations, server rendering, Drei TransformControls, or a Node.js production runtime. Recheck available compatible releases before the next dependency update. Contact-form delivery and WEARFORM's separate AI service require separate service-level verification.

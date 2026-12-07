@@ -30,7 +30,7 @@ import roadProtect from './Road-Protect.jpeg'
 
 // import pacMan from './PacMan-Game.png'
 
-import AIShirtModel from './Customize-Your-Own-Shirt.png'
+import wearform from "./wearform-social-preview.jpg";
 
 
 
@@ -62,5 +62,5 @@ export {
   nextMarket,
   cinemaHub,
   sharonGalOr,
-  AIShirtModel,
+  wearform,
 };
